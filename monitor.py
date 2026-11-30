@@ -12,7 +12,7 @@ import urllib.error
 import urllib.request
 
 TARGETS = [
-    ('management_https', 'https://management.puplabs-media.com/login', 'html'),
+    ('management_https', 'https://management.puplabs-media.com/up', 'html'),
     ('player_loader', 'https://player.puplabs-media.com/loader/v1.js', 'javascript'),
     ('player_stable', 'https://player.puplabs-media.com/channels/stable.json', 'json'),
 ]

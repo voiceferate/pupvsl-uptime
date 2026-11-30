@@ -5,7 +5,7 @@ no Management application source, SSH/R2 credentials, database access or video I
 Canonical operator source is maintained in the private Management repository:
 `scripts/external-uptime.py` and `deploy/external-monitor/`.
 
-GitHub-hosted Ubuntu runners check Management login, player loader and the stable
+GitHub-hosted Ubuntu runners check the Management health endpoint (`/up`, outside Cloudflare Access), player loader and the stable
 channel every five minutes (minutes 03, 08, ... 58). Requests retry three times;
 Telegram reports incident/recovery transitions and an explicit setup test. Only
 sealed GitHub Actions Secrets contain the bot token and chat ID. No pull-request or
